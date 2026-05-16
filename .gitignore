@@ -1,0 +1,7 @@
+*.xlsx
+*.docx
+*.tmp
+*.tmp:*
+scripts/
+Zone.Identifier
+*:Zone.Identifier
