@@ -50,24 +50,7 @@
     function initMap() {
         map = new maplibregl.Map({
             container: 'map',
-            style: {
-                version: 8,
-                sources: {
-                    'carto-dark': {
-                        type: 'raster',
-                        tiles: [
-                            'https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png',
-                            'https://b.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png',
-                        ],
-                        tileSize: 256,
-                    },
-                },
-                layers: [{
-                    id: 'carto-dark-layer',
-                    type: 'raster',
-                    source: 'carto-dark',
-                }],
-            },
+            style: 'https://tiles.openfreemap.org/styles/dark',
             center: [127.0, 36.5],
             zoom: 6.8,
             pitch: 40,
